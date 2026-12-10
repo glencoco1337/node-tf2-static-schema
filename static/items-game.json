@@ -206638,13 +206638,25 @@
             "item_description": "#TF_dec26_boston_blitz_Desc",
             "item_type_name": "#TF_Wearable_Shoes",
             "equip_region": "feet",
+            "image_inventory": "backpack/workshop/player/items/scout/dec26_boston_blitz/dec26_boston_blitz",
+            "capabilities": {
+                "can_craft_count": "1",
+                "paintable": "1"
+            },
+            "model_player": "models/workshop/player/items/scout/dec26_boston_blitz/dec26_boston_blitz.mdl",
+            "used_by_classes": {
+                "scout": "1"
+            },
             "visuals": {
                 "styles": {
                     "0": {
                         "model_player": "models/workshop/player/items/scout/dec26_boston_blitz/dec26_boston_blitz.mdl",
                         "skin_red": "0",
                         "skin_blu": "1",
-                        "name": "#TF_dec26_boston_blitz_style1"
+                        "name": "#TF_dec26_boston_blitz_style1",
+                        "additional_hidden_bodygroups": {
+                            "shoes_socks": "1"
+                        }
                     },
                     "1": {
                         "model_player": "models/workshop/player/items/scout/dec26_boston_blitz_style2/dec26_boston_blitz_style2.mdl",
@@ -206656,18 +206668,12 @@
                         "model_player": "models/workshop/player/items/scout/dec26_boston_blitz_style3/dec26_boston_blitz_style3.mdl",
                         "skin_red": "0",
                         "skin_blu": "1",
-                        "name": "#TF_dec26_boston_blitz_style3"
+                        "name": "#TF_dec26_boston_blitz_style3",
+                        "additional_hidden_bodygroups": {
+                            "shoes_socks": "1"
+                        }
                     }
                 }
-            },
-            "image_inventory": "backpack/workshop/player/items/scout/dec26_boston_blitz/dec26_boston_blitz",
-            "capabilities": {
-                "can_craft_count": "1",
-                "paintable": "1"
-            },
-            "model_player": "models/workshop/player/items/scout/dec26_boston_blitz/dec26_boston_blitz.mdl",
-            "used_by_classes": {
-                "scout": "1"
             },
             "mouse_pressed_sound": "ui/item_hat_pickup.wav",
             "drop_sound": "ui/item_hat_drop.wav"
