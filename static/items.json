@@ -49309,6 +49309,171 @@
         ]
     },
     {
+        "name": "MvM Coastrock",
+        "defindex": 1207,
+        "item_class": "no_entity",
+        "item_type_name": "",
+        "item_name": "MvM Coastrock",
+        "proper_name": false,
+        "model_player": null,
+        "item_quality": 255,
+        "image_inventory": "backpack/workshop/tf2",
+        "min_ilevel": 1,
+        "max_ilevel": 100,
+        "image_url": "http://media.steampowered.com/apps/440/icons/tf2.bcba02bae05d7b23b9de66e534a0b1c42fdea3ac.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/tf2_large.e42d391e745a895ec4796d3f470bc27a12fea89b.png",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "used_by_classes": [],
+        "attributes": [
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "name": "MvM Sequoia Trees",
+        "defindex": 1208,
+        "item_class": "no_entity",
+        "item_type_name": "",
+        "item_name": "MvM Sequoia Trees",
+        "proper_name": false,
+        "model_player": null,
+        "item_quality": 255,
+        "image_inventory": "backpack/workshop/tf2",
+        "min_ilevel": 1,
+        "max_ilevel": 100,
+        "image_url": "http://media.steampowered.com/apps/440/icons/tf2.bcba02bae05d7b23b9de66e534a0b1c42fdea3ac.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/tf2_large.e42d391e745a895ec4796d3f470bc27a12fea89b.png",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "used_by_classes": [],
+        "attributes": [
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "name": "MvM Maple Trees",
+        "defindex": 1209,
+        "item_class": "no_entity",
+        "item_type_name": "",
+        "item_name": "MvM Maple Trees",
+        "proper_name": false,
+        "model_player": null,
+        "item_quality": 255,
+        "image_inventory": "backpack/workshop/tf2",
+        "min_ilevel": 1,
+        "max_ilevel": 100,
+        "image_url": "http://media.steampowered.com/apps/440/icons/tf2.bcba02bae05d7b23b9de66e534a0b1c42fdea3ac.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/tf2_large.e42d391e745a895ec4796d3f470bc27a12fea89b.png",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "used_by_classes": [],
+        "attributes": [
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "name": "MvM Combat Tank",
+        "defindex": 1210,
+        "item_class": "no_entity",
+        "item_type_name": "",
+        "item_name": "MvM Combat Tank",
+        "proper_name": false,
+        "model_player": null,
+        "item_quality": 255,
+        "image_inventory": "backpack/workshop/tf2",
+        "min_ilevel": 1,
+        "max_ilevel": 100,
+        "image_url": "http://media.steampowered.com/apps/440/icons/tf2.bcba02bae05d7b23b9de66e534a0b1c42fdea3ac.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/tf2_large.e42d391e745a895ec4796d3f470bc27a12fea89b.png",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "used_by_classes": [],
+        "attributes": [
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "name": "MvM More Tanks",
+        "defindex": 1211,
+        "item_class": "no_entity",
+        "item_type_name": "",
+        "item_name": "MvM More Tanks",
+        "proper_name": false,
+        "model_player": null,
+        "item_quality": 255,
+        "image_inventory": "backpack/workshop/tf2",
+        "min_ilevel": 1,
+        "max_ilevel": 100,
+        "image_url": "http://media.steampowered.com/apps/440/icons/tf2.bcba02bae05d7b23b9de66e534a0b1c42fdea3ac.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/tf2_large.e42d391e745a895ec4796d3f470bc27a12fea89b.png",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "used_by_classes": [],
+        "attributes": [
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
         "name": "World Traveler",
         "defindex": 1899,
         "item_class": "tf_wearable",
