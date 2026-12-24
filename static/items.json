@@ -14186,7 +14186,7 @@
         "name": "Honcho's Headgear",
         "defindex": 391,
         "item_class": "tf_wearable",
-        "item_type_name": "Hat",
+        "item_type_name": "Headgear",
         "item_name": "Honcho's Headgear",
         "item_description": "This hat has mean written all over it.\n(Note from Legal: This hat has nothing written on it.)",
         "proper_name": false,
@@ -20649,7 +20649,7 @@
         "name": "Wrap Battler",
         "defindex": 546,
         "item_class": "tf_wearable",
-        "item_type_name": "Costume Piece",
+        "item_type_name": "Hat",
         "item_name": "Wrap Battler",
         "proper_name": true,
         "item_slot": "misc",
@@ -20699,7 +20699,7 @@
         "name": "B-ankh!",
         "defindex": 547,
         "item_class": "tf_wearable",
-        "item_type_name": "Wrap",
+        "item_type_name": "Bandages",
         "item_name": "B-Ankh!",
         "proper_name": false,
         "item_slot": "misc",
@@ -21549,7 +21549,7 @@
         "name": "Holy Hunter",
         "defindex": 564,
         "item_class": "tf_wearable",
-        "item_type_name": "Costume Piece",
+        "item_type_name": "Hat",
         "item_name": "Holy Hunter",
         "proper_name": true,
         "item_slot": "misc",
@@ -46042,7 +46042,7 @@
         "name": "The Nabler",
         "defindex": 1124,
         "item_class": "tf_wearable",
-        "item_type_name": "Mask",
+        "item_type_name": "Robotic Head",
         "item_name": "Nabler",
         "proper_name": true,
         "item_slot": "misc",
@@ -49479,6 +49479,39 @@
         "item_class": "no_entity",
         "item_type_name": "",
         "item_name": "MvM Sequoia",
+        "proper_name": false,
+        "model_player": null,
+        "item_quality": 255,
+        "image_inventory": "backpack/workshop/tf2",
+        "min_ilevel": 1,
+        "max_ilevel": 100,
+        "image_url": "http://media.steampowered.com/apps/440/icons/tf2.bcba02bae05d7b23b9de66e534a0b1c42fdea3ac.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/tf2_large.e42d391e745a895ec4796d3f470bc27a12fea89b.png",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "used_by_classes": [],
+        "attributes": [
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "name": "MvM Dockyard",
+        "defindex": 1213,
+        "item_class": "no_entity",
+        "item_type_name": "",
+        "item_name": "MvM Dockyard",
         "proper_name": false,
         "model_player": null,
         "item_quality": 255,
@@ -471268,6 +471301,241 @@
         ]
     },
     {
+        "name": "poLANd.tf Winner 2027",
+        "defindex": 19414,
+        "item_class": "tf_wearable",
+        "item_type_name": "Tournament Medal",
+        "item_name": "poLANd.tf Winner",
+        "item_description": "2027",
+        "proper_name": false,
+        "item_slot": "misc",
+        "model_player": "models/workshop/player/items/all_class/polandtf_first/polandtf_first_Scout.mdl",
+        "item_quality": 6,
+        "image_inventory": "backpack/workshop/player/items/all_class/polandtf_first/polandtf_first",
+        "min_ilevel": 25,
+        "max_ilevel": 25,
+        "image_url": "http://media.steampowered.com/apps/440/icons/polandtf_first.bf2095a88cd37ca412518dc8c5d1d94ab2e81c6e.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/polandtf_first_large.97c6db4940b4da8cb2a2d3f215355a14561e84b4.png",
+        "drop_type": "none",
+        "craft_class": "",
+        "craft_material_type": "",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "attributes": [
+            {
+                "name": "kill eater score type",
+                "class": "kill_eater_score_type",
+                "value": 64
+            },
+            {
+                "name": "kill eater kill type",
+                "class": "kill_eater_kill_type",
+                "value": 64
+            },
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "name": "poLANd.tf 2nd Place 2027",
+        "defindex": 19415,
+        "item_class": "tf_wearable",
+        "item_type_name": "Tournament Medal",
+        "item_name": "poLANd.tf 2nd Place",
+        "item_description": "2027",
+        "proper_name": false,
+        "item_slot": "misc",
+        "model_player": "models/workshop/player/items/all_class/polandtf_second/polandtf_second_Scout.mdl",
+        "item_quality": 6,
+        "image_inventory": "backpack/workshop/player/items/all_class/polandtf_second/polandtf_second",
+        "min_ilevel": 25,
+        "max_ilevel": 25,
+        "image_url": "http://media.steampowered.com/apps/440/icons/polandtf_second.04be200fce68a1f8678bc1dd9463b54fa4849da8.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/polandtf_second_large.8206b5561b03920c9922d39ecc869661478217d7.png",
+        "drop_type": "none",
+        "craft_class": "",
+        "craft_material_type": "",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "attributes": [
+            {
+                "name": "kill eater score type",
+                "class": "kill_eater_score_type",
+                "value": 64
+            },
+            {
+                "name": "kill eater kill type",
+                "class": "kill_eater_kill_type",
+                "value": 64
+            },
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "name": "poLANd.tf 3rd Place 2027",
+        "defindex": 19416,
+        "item_class": "tf_wearable",
+        "item_type_name": "Tournament Medal",
+        "item_name": "poLANd.tf 3rd Place",
+        "item_description": "2027",
+        "proper_name": false,
+        "item_slot": "misc",
+        "model_player": "models/workshop/player/items/all_class/polandtf_third/polandtf_third_Scout.mdl",
+        "item_quality": 6,
+        "image_inventory": "backpack/workshop/player/items/all_class/polandtf_third/polandtf_third",
+        "min_ilevel": 25,
+        "max_ilevel": 25,
+        "image_url": "http://media.steampowered.com/apps/440/icons/polandtf_third.ceb5e09991894355e2198273c256375f189f50e6.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/polandtf_third_large.e5f652f2c44e6ec0954b841c0ef6962027167f98.png",
+        "drop_type": "none",
+        "craft_class": "",
+        "craft_material_type": "",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "attributes": [
+            {
+                "name": "kill eater score type",
+                "class": "kill_eater_score_type",
+                "value": 64
+            },
+            {
+                "name": "kill eater kill type",
+                "class": "kill_eater_kill_type",
+                "value": 64
+            },
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "name": "poLANd.tf Attendee 2027",
+        "defindex": 19417,
+        "item_class": "tf_wearable",
+        "item_type_name": "Tournament Medal",
+        "item_name": "poLANd.tf Attendee",
+        "item_description": "2027",
+        "proper_name": false,
+        "item_slot": "misc",
+        "model_player": "models/workshop/player/items/all_class/polandtf_participant/polandtf_participant_Scout.mdl",
+        "item_quality": 6,
+        "image_inventory": "backpack/workshop/player/items/all_class/polandtf_participant/polandtf_participant",
+        "min_ilevel": 25,
+        "max_ilevel": 25,
+        "image_url": "http://media.steampowered.com/apps/440/icons/polandtf_participant.a247110b51a92fbb9e023da3f543ca1fc9bcd212.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/polandtf_participant_large.6635417bb1a077d86c7d158161bdbef7bca7caea.png",
+        "drop_type": "none",
+        "craft_class": "",
+        "craft_material_type": "",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "attributes": [
+            {
+                "name": "kill eater score type",
+                "class": "kill_eater_score_type",
+                "value": 64
+            },
+            {
+                "name": "kill eater kill type",
+                "class": "kill_eater_kill_type",
+                "value": 64
+            },
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
+        "name": "poLANd.tf Staff 2027",
+        "defindex": 19418,
+        "item_class": "tf_wearable",
+        "item_type_name": "Tournament Medal",
+        "item_name": "poLANd.tf Staff",
+        "item_description": "2027",
+        "proper_name": false,
+        "item_slot": "misc",
+        "model_player": "models/workshop/player/items/all_class/polandtf_staff/polandtf_staff_Scout.mdl",
+        "item_quality": 6,
+        "image_inventory": "backpack/workshop/player/items/all_class/polandtf_staff/polandtf_staff",
+        "min_ilevel": 25,
+        "max_ilevel": 25,
+        "image_url": "http://media.steampowered.com/apps/440/icons/polandtf_staff.297b24c5ed5d71edc67ff954e67b5c25a044457e.png",
+        "image_url_large": "http://media.steampowered.com/apps/440/icons/polandtf_staff_large.13ef79cf3d44aafe130fbf74e69343e2036fa058.png",
+        "drop_type": "none",
+        "craft_class": "",
+        "craft_material_type": "",
+        "capabilities": {
+            "can_gift_wrap": true,
+            "can_craft_mark": true,
+            "can_be_restored": true,
+            "strange_parts": true,
+            "can_card_upgrade": true,
+            "can_strangify": true,
+            "can_killstreakify": true,
+            "can_consume": true
+        },
+        "attributes": [
+            {
+                "name": "kill eater score type",
+                "class": "kill_eater_score_type",
+                "value": 64
+            },
+            {
+                "name": "kill eater kill type",
+                "class": "kill_eater_kill_type",
+                "value": 64
+            },
+            {
+                "name": "cannot trade",
+                "class": "cannot_trade",
+                "value": 1
+            }
+        ]
+    },
+    {
         "name": "Cosmetic Strangifier Recipe 1",
         "defindex": 20000,
         "item_class": "tool",
@@ -474995,7 +475263,7 @@
         "name": "Halogen Head Lamp",
         "defindex": 30041,
         "item_class": "tf_wearable",
-        "item_type_name": "Hat",
+        "item_type_name": "Lantern",
         "item_name": "Halogen Head Lamp",
         "item_description": "This medical marvel improves on the obsolete doctor's head mirror by replacing the mirror part with a 10,000 watt lamp part that can be seen from space. Peer inside your patients' disease-riddled ears, noses and throats from a safe distance.",
         "proper_name": false,
@@ -482448,7 +482716,7 @@
         "name": "The Hound's Hood",
         "defindex": 30207,
         "item_class": "tf_wearable",
-        "item_type_name": "Costume Piece",
+        "item_type_name": "Hood",
         "item_name": "Hound's Hood",
         "proper_name": true,
         "item_slot": "misc",
@@ -482495,7 +482763,7 @@
         "name": "The Terrier Trousers",
         "defindex": 30208,
         "item_class": "tf_wearable",
-        "item_type_name": "Costume Piece",
+        "item_type_name": "Pants",
         "item_name": "Terrier Trousers",
         "proper_name": true,
         "item_slot": "misc",
@@ -495001,7 +495269,7 @@
         "name": "Hellhunter's Headpiece",
         "defindex": 30521,
         "item_class": "tf_wearable",
-        "item_type_name": "Costume Piece",
+        "item_type_name": "Hat",
         "item_name": "Hellhunter's Headpiece",
         "proper_name": true,
         "item_slot": "misc",
@@ -495690,7 +495958,7 @@
         "name": "Minsk Beef",
         "defindex": 30533,
         "item_class": "tf_wearable",
-        "item_type_name": "Costume Piece",
+        "item_type_name": "Horns",
         "item_name": "Minsk Beef",
         "proper_name": true,
         "item_slot": "misc",
@@ -521923,7 +522191,7 @@
         "name": "Spooky Head-Bouncers",
         "defindex": 31209,
         "item_class": "tf_wearable",
-        "item_type_name": "Hat",
+        "item_type_name": "Headband",
         "item_name": "Spooky Head-Bouncers",
         "proper_name": false,
         "item_slot": "misc",
@@ -523783,7 +524051,7 @@
         "name": "Cozy Catchers",
         "defindex": 31250,
         "item_class": "tf_wearable",
-        "item_type_name": "Hat",
+        "item_type_name": "Headband",
         "item_name": "Cozy Catchers",
         "proper_name": false,
         "item_slot": "misc",
@@ -530697,7 +530965,7 @@
         "name": "Dead Heat",
         "defindex": 31389,
         "item_class": "tf_wearable",
-        "item_type_name": "Mask",
+        "item_type_name": "Robotic Head",
         "item_name": "Dead Heat",
         "proper_name": false,
         "item_slot": "misc",
@@ -537611,7 +537879,7 @@
         "name": "Esprit De Corps",
         "defindex": 31528,
         "item_class": "tf_wearable",
-        "item_type_name": "Jacket",
+        "item_type_name": "Suit",
         "item_name": "Esprit de Corps",
         "proper_name": false,
         "item_slot": "misc",
@@ -539385,7 +539653,7 @@
         "name": "Ripped Runts",
         "defindex": 31564,
         "item_class": "tf_wearable",
-        "item_type_name": "Pants",
+        "item_type_name": "Torn Pants",
         "item_name": "Ripped Runts",
         "proper_name": false,
         "item_slot": "misc",
@@ -543149,7 +543417,7 @@
         "name": "Mined Mind",
         "defindex": 31638,
         "item_class": "tf_wearable",
-        "item_type_name": "Helmet",
+        "item_type_name": "Headache",
         "item_name": "Mined Mind",
         "proper_name": false,
         "item_slot": "misc",

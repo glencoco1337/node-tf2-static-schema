@@ -29425,7 +29425,7 @@
             },
             "loadondemand": "1",
             "show_in_armory": "1",
-            "item_type_name": "#TF_Wearable_Hat",
+            "item_type_name": "#TF_Wearable_Headgear",
             "item_name": "#TF_HonchosHeadgear",
             "item_description": "#TF_HonchosHeadgear_Desc",
             "item_slot": "head",
@@ -34690,6 +34690,7 @@
             "prefab": "valve halloween_costume_piece_2011 base_hat",
             "item_name": "#TF_Hwn_ScoutHat",
             "item_description": "#TF_Hwn_ScoutHat_Desc",
+            "item_type_name": "#TF_Wearable_Hat",
             "item_slot": "head",
             "equip_region": "hat",
             "propername": "1",
@@ -34710,7 +34711,7 @@
             "prefab": "valve halloween_costume_piece_2011 base_misc",
             "item_name": "#TF_Hwn_ScoutMisc1",
             "item_description": "#TF_Hwn_ScoutMisc1_Desc",
-            "item_type_name": "#TF_Wearable_Wrap",
+            "item_type_name": "#TF_Wearable_Bandages",
             "equip_regions": {
                 "sleeves": "1",
                 "necklace": "1"
@@ -34990,6 +34991,7 @@
             "prefab": "valve halloween_costume_piece_2011 base_hat",
             "item_name": "#TF_Hwn_SniperHat",
             "item_description": "#TF_Hwn_SniperHat_Desc",
+            "item_type_name": "#TF_Wearable_Hat",
             "item_slot": "head",
             "equip_region": "hat",
             "propername": "1",
@@ -51219,7 +51221,7 @@
                 "can_craft_if_purchased": "1"
             },
             "show_in_armory": "1",
-            "item_type_name": "#TF_Wearable_Mask",
+            "item_type_name": "#TF_Wearable_RoboticHead",
             "item_name": "#TF_Nabler",
             "item_slot": "misc",
             "propername": "1",
@@ -54003,9 +54005,24 @@
         },
         "1212": {
             "name": "MvM Sequoia",
-            "first_sale_date": "2026/11/27",
+            "first_sale_date": "2026/12/14",
             "item_class": "no_entity",
             "item_name": "#TF_dec26_MvM_Sequoia",
+            "image_inventory": "backpack/workshop/tf2",
+            "image_inventory_size_w": "128",
+            "image_inventory_size_h": "82",
+            "attributes": {
+                "cannot trade": {
+                    "attribute_class": "cannot_trade",
+                    "value": "1"
+                }
+            }
+        },
+        "1213": {
+            "name": "MvM Dockyard",
+            "first_sale_date": "2026/12/14",
+            "item_class": "no_entity",
+            "item_name": "#TF_dec26_MvM_Dockyard",
             "image_inventory": "backpack/workshop/tf2",
             "image_inventory_size_w": "128",
             "image_inventory_size_h": "82",
@@ -164414,6 +164431,56 @@
                 "basename": "models/workshop/player/items/all_class/qel_staff/qel_staff_%s.mdl"
             }
         },
+        "19414": {
+            "name": "poLANd.tf Winner 2027",
+            "prefab": "tournament_medal",
+            "item_name": "#TF_TournamentMedal_polandtf_first",
+            "item_description": "#TF_TournamentMedal_2027",
+            "image_inventory": "backpack/workshop/player/items/all_class/polandtf_first/polandtf_first",
+            "model_player_per_class": {
+                "basename": "models/workshop/player/items/all_class/polandtf_first/polandtf_first_%s.mdl"
+            }
+        },
+        "19415": {
+            "name": "poLANd.tf 2nd Place 2027",
+            "prefab": "tournament_medal",
+            "item_name": "#TF_TournamentMedal_polandtf_second",
+            "item_description": "#TF_TournamentMedal_2027",
+            "image_inventory": "backpack/workshop/player/items/all_class/polandtf_second/polandtf_second",
+            "model_player_per_class": {
+                "basename": "models/workshop/player/items/all_class/polandtf_second/polandtf_second_%s.mdl"
+            }
+        },
+        "19416": {
+            "name": "poLANd.tf 3rd Place 2027",
+            "prefab": "tournament_medal",
+            "item_name": "#TF_TournamentMedal_polandtf_third",
+            "item_description": "#TF_TournamentMedal_2027",
+            "image_inventory": "backpack/workshop/player/items/all_class/polandtf_third/polandtf_third",
+            "model_player_per_class": {
+                "basename": "models/workshop/player/items/all_class/polandtf_third/polandtf_third_%s.mdl"
+            }
+        },
+        "19417": {
+            "name": "poLANd.tf Attendee 2027",
+            "prefab": "tournament_medal",
+            "item_name": "#TF_TournamentMedal_polandtf_participant",
+            "item_description": "#TF_TournamentMedal_2027",
+            "image_inventory": "backpack/workshop/player/items/all_class/polandtf_participant/polandtf_participant",
+            "model_player_per_class": {
+                "basename": "models/workshop/player/items/all_class/polandtf_participant/polandtf_participant_%s.mdl"
+            }
+        },
+        "19418": {
+            "name": "poLANd.tf Staff 2027",
+            "prefab": "tournament_medal",
+            "item_name": "#TF_TournamentMedal_polandtf_staff",
+            "item_description": "#TF_TournamentMedal_2027",
+            "image_inventory": "backpack/workshop/player/items/all_class/polandtf_staff/polandtf_staff",
+            "model_player_per_class": {
+                "basename": "models/workshop/player/items/all_class/polandtf_staff/polandtf_staff_%s.mdl"
+            }
+        },
         "20000": {
             "name": "Cosmetic Strangifier Recipe 1",
             "prefab": "dynamic_recipe_base",
@@ -166068,7 +166135,7 @@
             "item_name": "#TF_robo_medic_otolaryngologists_mirror",
             "item_description": "#TF_robo_medic_otolaryngologists_mirror_Desc",
             "equip_region": "hat",
-            "item_type_name": "#TF_Wearable_Hat",
+            "item_type_name": "#TF_Wearable_Lantern",
             "image_inventory": "backpack/workshop/player/items/medic/robo_medic_otolaryngologists_mirror/robo_medic_otolaryngologists_mirror",
             "model_player": "models/workshop/player/items/medic/robo_medic_otolaryngologists_mirror/robo_medic_otolaryngologists_mirror.mdl",
             "used_by_classes": {
@@ -169739,7 +169806,7 @@
         "30207": {
             "name": "The Hound's Hood",
             "prefab": "halloween2013 hat",
-            "item_type_name": "#TF_Wearable_Costume",
+            "item_type_name": "#TF_Wearable_Hood",
             "item_name": "#TF_hw2013_horrifying_hound_hood",
             "item_description": "#TF_hw2013_horrifying_hound_hood_Desc",
             "equip_region": "hat",
@@ -169764,7 +169831,7 @@
         "30208": {
             "name": "The Terrier Trousers",
             "prefab": "halloween2013 misc",
-            "item_type_name": "#TF_Wearable_Costume",
+            "item_type_name": "#TF_Wearable_Pants",
             "item_name": "#TF_hw2013_terrifying_terrier_trousers",
             "item_description": "#TF_hw2013_terrifying_terrier_trousers_Desc",
             "propername": "1",
@@ -176157,7 +176224,7 @@
             "prefab": "halloween2014 no_craft hat",
             "item_name": "#TF_sf14_hellhunters_headpiece",
             "item_description": "#TF_sf14_hellhunters_headpiece_Desc",
-            "item_type_name": "#TF_Wearable_Costume",
+            "item_type_name": "#TF_Wearable_Hat",
             "equip_region": "hat",
             "propername": "1",
             "image_inventory": "backpack/workshop/player/items/soldier/sf14_hellhunters_headpiece/sf14_hellhunters_headpiece",
@@ -176416,7 +176483,7 @@
             "prefab": "halloween2014 no_craft hat",
             "item_name": "#TF_sf14_halloween_minsk_beef",
             "item_description": "#TF_sf14_halloween_minsk_beef_Desc",
-            "item_type_name": "#TF_Wearable_Costume",
+            "item_type_name": "#TF_Wearable_Horns",
             "equip_region": "hat",
             "propername": "1",
             "image_inventory": "backpack/workshop/player/items/heavy/sf14_halloween_minsk_beef/sf14_halloween_minsk_beef",
@@ -191587,6 +191654,7 @@
             "prefab": "no_craft hat marketable",
             "item_name": "#TF_hwn2021_spooky_head_bouncers",
             "item_description": "#TF_hwn2021_spooky_head_bouncers_Desc",
+            "item_type_name": "#TF_Wearable_Headband",
             "equip_region": "hat",
             "drop_type": "drop",
             "image_inventory": "backpack/workshop/player/items/all_class/hwn2021_spooky_head_bouncers/hwn2021_spooky_head_bouncers",
@@ -193044,6 +193112,7 @@
             "prefab": "no_craft hat marketable",
             "item_name": "#TF_dec21_cozy_catchers",
             "item_description": "#TF_dec21_cozy_catchers_Desc",
+            "item_type_name": "#TF_Wearable_Headband",
             "equip_region": "hat",
             "drop_type": "drop",
             "visuals": {
@@ -197625,7 +197694,7 @@
             "item_name": "#TF_hwn2023_dead_heat",
             "item_description": "#TF_hwn2023_dead_heat_Desc",
             "equip_region": "pyro_head_replacement",
-            "item_type_name": "#TF_Wearable_Mask",
+            "item_type_name": "#TF_Wearable_RoboticHead",
             "visuals": {
                 "player_bodygroups": {
                     "head": "1"
@@ -202151,7 +202220,7 @@
             "prefab": "no_craft misc marketable",
             "item_name": "#TF_sum25_esprit",
             "item_description": "#TF_sum25_esprit_Desc",
-            "item_type_name": "#TF_Wearable_Jacket",
+            "item_type_name": "#TF_Wearable_Suit",
             "equip_region": "shirt",
             "image_inventory": "backpack/workshop/player/items/heavy/sum25_esprit/sum25_esprit",
             "capabilities": {
@@ -203243,7 +203312,7 @@
             "prefab": "no_craft misc marketable",
             "item_name": "#TF_hwn2025_ripped_runts",
             "item_description": "#TF_hwn2025_ripped_runts_Desc",
-            "item_type_name": "#TF_Wearable_Pants",
+            "item_type_name": "#TF_Wearable_TornPants",
             "equip_region": "pants",
             "visuals": {
                 "player_bodygroups": {
@@ -205799,7 +205868,7 @@
             "prefab": "no_craft hat marketable",
             "item_name": "#TF_hwn2026_mined_mind",
             "item_description": "#TF_hwn2026_mined_mind_Desc",
-            "item_type_name": "#TF_Wearable_Helmet",
+            "item_type_name": "#TF_Wearable_Headache",
             "equip_region": "hat",
             "image_inventory": "backpack/workshop/player/items/engineer/hwn2026_mined_mind/hwn2026_mined_mind",
             "capabilities": {
@@ -226886,13 +226955,13 @@
                 "system": "utaunt_spiralcool_purple_parent"
             },
             "3246": {
-                "system": "utaunt_frost_whirlwind6_teamcolor_red"
+                "system": "utaunt_frost_whirlwind11_teamcolor_red"
             },
             "3247": {
-                "system": "utaunt_frost_whirlwind6_teamcolor_blue"
+                "system": "utaunt_frost_whirlwind11_teamcolor_blue"
             },
             "3248": {
-                "system": "utaunt_frost_whirlwind6_aurora_parent"
+                "system": "utaunt_frost_whirlwind11_aurora_parent"
             },
             "3249": {
                 "system": "utaunt_ornamental_orb_parent"
